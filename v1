@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="pl" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+  <title></title>
+
+  <!--[if gte mso 9]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+  </xml>
+  <![endif]-->
+
+  <style>
+    html, body { margin:0 !important; padding:0 !important; width:100% !important; height:100% !important; }
+    * { -ms-text-size-adjust:100%; -webkit-text-size-adjust:100%; }
+    table, td { border-collapse:collapse !important; mso-table-lspace:0pt !important; mso-table-rspace:0pt !important; }
+    img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; display:block; height:auto; max-width:100%; }
+    a { text-decoration:none; }
+    .wrap { width:600px; max-width:600px; }
+    .p10 { padding:10px; }
+    .p10x0 { padding:10px 0; }
+
+    /* BASE TEXT */
+    .txt { font-family:'Lato', Arial, sans-serif; color:#3a3a3a; }
+
+    /* HEADLINE + PARAGRAPH */
+    .h1 {
+      font-family:'Lato', Arial, sans-serif;
+      font-size:36px; line-height:1.15; font-weight:700;
+      color:#3a3a3a; margin:0;
+      overflow-wrap:anywhere; word-break:break-word;
+    }
+    .p  { font-family:'Lato', Arial, sans-serif; font-size:18px; line-height:1.5; font-weight:400; color:#3a3a3a; margin:0; }
+
+    .menu a { display:inline-block; padding:5px 40px; font-weight:700; font-size:16px; color:#3a3a3a; }
+    .social a { display:inline-block; padding:5px 25px; font-weight:700; font-size:16px; color:#3a3a3a; }
+    .legal { font-size:14px; line-height:1.4; color:#3a3a3a; }
+    .legal a { color:#3a3a3a; text-decoration:underline; }
+
+    /* ===== CTA module ===== */
+    .cta-main {
+      display:block;
+      width:100%;
+      max-width:540px;
+      margin:0 auto;
+      box-sizing:border-box;
+      text-align:center;
+      background:#000000;
+      color:#ffffff !important;
+      font-family:'Lato',Arial,sans-serif;
+      font-size:18px;
+      font-weight:700;
+      padding:15px 20px;
+      border-radius:50px;
+      text-decoration:none;
+    }
+
+    .cta-subtable { width:100%; }
+    .cta-subcol { width:50%; }
+
+    .cta-sub {
+      display:block;
+      width:260px;
+      margin:0 auto;
+      box-sizing:border-box;
+      text-align:center;
+      background:#ffffff;
+      color:#3a3a3a !important;
+      border:1px solid #3a3a3a;
+      font-family:'Lato',Arial,sans-serif;
+      font-size:16px;
+      font-weight:700;
+      padding:13px 16px;
+      border-radius:50px;
+      text-decoration:none;
+    }
+
+    /* ===== Categories module ===== */
+    .cat-label {
+  font-family:'Lato', Arial, sans-serif;
+  font-size:14px;
+  line-height:18px;
+  font-weight:700;
+  color:#3a3a3a;
+  text-align:left;
+  padding-top:8px;
+  height:18px;
+  overflow:hidden;
+  mso-line-height-rule:exactly;
+}
+
+.cat-label2 {
+  font-family:'Lato', Arial, sans-serif;
+  font-size:14px;
+  line-height:18px;
+  font-weight:400;
+  color:#3a3a3a;
+  text-align:left;
+  padding-top:4px;
+  height:36px;
+  overflow:hidden;
+  mso-line-height-rule:exactly;
+  vertical-align: top;
+}
+    
+    
+
+    .cat-btn {
+      display:block;
+      width:100%;
+      box-sizing:border-box;
+      text-align:center;
+      background:#000000;
+      color:#ffffff !important;
+      font-family:'Lato',Arial,sans-serif;
+      font-size:16px;
+      font-weight:700;
+      padding:14px 16px;
+      border-radius:40px;
+      text-decoration:none;
+    }
+
+    @media (max-width:600px){
+      .wrap { width:100% !important; }
+      .menu a { padding:5px 12px !important; font-size:14px !important; }
+      .social a { padding:5px 10px !important; font-size:15px !important; }
+
+      .h1 { font-size:28px !important; }
+      .p { font-size:16px !important; }
+
+      .cta-main { font-size:16px !important; }
+      .cta-subcol { display:block !important; width:100% !important; }
+      .cta-sub { width:100% !important; font-size:15px !important; }
+
+      .cat-label { font-size:13px !important; line-height:17px !important; }
+      .cat-btn { font-size:15px !important; }
+    }
+  </style>
+
+  <!--[if !mso]><!-->
+  <link href="https://fonts.googleapis.com/css?family=Lato:400,700" rel="stylesheet" type="text/css">
+  <!--<![endif]-->
+</head>
+
+<body style="margin:0; padding:0 !important; mso-line-height-rule:exactly; background:#ffffff;">
+
+@{
+  /* =========================
+     KONFIG (EDYTUJ TYLKO TO)
+     ========================= */
+
+  
+  // HERO
+  var heroImgSrc = "https://blob.sxv.pl/shops/2026/02/caeaccbe9b712393f38c549218fa66d5f648a208.jpg";
+  var heroImgAlt = "Kobieta obuwie testy";
+
+  var heroTitle = "ROA // TECHNICAL OUTERWEAR";
+  var heroCopy  = "Najnowszy drop od ROA to definicja nowoczesnego outdooru, gdzie technologia spotyka się z bezkompromisowym designem. Poznaj włoski rygor, który zrewolucjonizował estetykę gorpcore i wyznaczył nowe standardy technicznej odzieży.";
+  
+  // =========================
+// KOD RABATOWY (optional)
+// =========================
+var promoCodeLabel = "TWÓJ KOD RABATOWY";   // optional
+var promoCodeValue = "WS22026";               // np. "AIRMAX20"
+var promoCodeCopy  = "Użyj kod w koszyku. Kupony rabatowe nie łączą się.";               // np. "Wpisz kod w koszyku. Nie łączy się z innymi promocjami."
+var promoCodeNote  = "Ważny do 29.02.2026";               // np. "Ważny do 29.02.2026, 23:59"
+
+  // PROMO INFO (optional)
+  var promoInfo = "Testowe promocyjne info. Testowe promocyjne info. Testowe promocyjne info.";
+
+  // CTA
+  var ctaMainLabel = "Wszystkie produkty";
+  var ctaMainUrl   = "https://warsawsneakerstore.com/products/kobieta-obuwie-365eu/genders=w&categories=2&sizetype=eu&sizes=36.5&sort=news&size=24";
+
+  var ctaWomenLabel = "Dla niej";
+  var ctaWomenUrl   = "https://warsawsneakerstore.com/menu/obuwie/damskie";
+
+  var ctaMenLabel = "Dla niego";
+  var ctaMenUrl   = "https://warsawsneakerstore.com/menu/obuwie/meskie";
+
+  // SEKCJA KAFLI (optional title/copy/cta)
+  var catSectionTitle = "Top marki";
+  var catSectionCopy  = "testowe copy do sekcji";
+  var catSectionCtaLabel = "Jeśli chcesz możesz";
+  var catSectionCtaUrl   = "https://warsawsneakerstore.com/menu/obuwie/damskie";
+
+  // KAFLE: Żeby blok się pokazał, musisz mieć komplet: 3 / 4 / 6 / 8
+  // name jest opcjonalny (może być pusty), ale url i img muszą być.
+
+  // 1
+  var cat1Url = "https://warsawsneakerstore.com/adidas-handball-spezial-brown-if6490.html";
+  var cat1Img = "https://blob.sxv.pl/shops/media/wbsquare2/2024/adidas/230130/adidas-handball-spezial-w-brown-if6490-6616df3da4570.webp";
+  var cat1Alt = "adidas Handball spezial W Brown";
+  var cat1Name = "adidas"; // optional
+  var cat1ProductName = "Handball spezial W Brown";// optional
+
+  // 2
+  var cat2Url = "https://warsawsneakerstore.com/adidas-superstar-ii-core-black-cloud-white-ji0079.html";
+  var cat2Img = "https://blob.sxv.pl/shops/media/wbsquare2/2025/adidas/240624/adidas-superstar-ii-core-black-cloud-white-ji0079-67bf042a42437.webp";
+  var cat2Alt = "adidas superstar ii core black cloud white";
+  var cat2Name = "adidas";
+  var cat2ProductName = "superstar ii core black cloud white";
+
+  // 3
+  var cat3Url = "https://warsawsneakerstore.com/adidas-superstar-ii-cloud-white-core-black-ih8659.html";
+  var cat3Img = "https://blob.sxv.pl/shops/media/wbsquare2/2025/adidas/240623/adidas-superstar-ii-cloud-white-core-black-ih8659-67bee9423cc1e.webp";
+  var cat3Alt = "adidas superstart ii cloud white core black";
+  var cat3Name = "adidas";
+  var cat3ProductName = "superstart ii cloud white core black";
+
+  // 4
+  var cat4Url = "https://warsawsneakerstore.com/adidas-campus-00s-grey-three-hq8707.html"; // ustaw, żeby mieć 4 / 6 / 8
+  var cat4Img = "https://blob.sxv.pl/shops/media/wbsquare2/2023/adidas/214936/adidas-campus-00s-grey-three-hq8707-64e70ab1617fe.jpg";
+  var cat4Alt = "adidas Campus 00s Grey Three";
+  var cat4Name = "adidas";
+  var cat4ProductName = "Campus 00s Grey Three";
+
+  // 5
+  var cat5Url = "https://warsawsneakerstore.com/asics-gel-1130-white-black-1201b019-100.html";
+  var cat5Img = "https://blob.sxv.pl/shops/media/wbsquare2/2024/asics/230574/asics-gel-1130-white-black-1201b019-100-6606655e8eb5a.webp";
+  var cat5Alt = "Asics Gel-1130 White Black";
+  var cat5Name = "Asics";
+  var cat5ProductName = "Gel-1130 White Black";
+
+  // 6
+  var cat6Url = "https://warsawsneakerstore.com/adidas-samba-og-night-indigo-js3934.html";
+  var cat6Img = "https://blob.sxv.pl/shops/media/wbsquare2/2025/adidas/249510/adidas-samba-og-w-night-indigo-js3934-68fb7fdf0e56c.webp";
+  var cat6Alt = "adidas Samba OG Night Indigo";
+  var cat6Name = "adidas";
+  var cat6ProductName = "Samba OG Night Indigo";
+
+  // 7
+  var cat7Url = "";
+  var cat7Img = "";
+  var cat7Alt = "";
+  var cat7Name = "";
+  var cat7ProductName = "";
+
+  // 8
+  var cat8Url = "";
+  var cat8Img = "";
+  var cat8Alt = "";
+  var cat8Name = "";
+  var cat8ProductName = "";
+    // =========================
+  // SEKCJA MĘŻCZYZNA (optional)
+  // =========================
+
+  // Tytuł + copy sekcji mężczyzna (opcjonalny)
+  var menSectionTitle = "";
+  var menSectionCopy  = "";
+  
+  // Baner mężczyzna (opcjonalny)
+  var menBannerUrl = "";
+  var menBannerImg = "";
+  var menBannerAlt = "";
+
+  // Kafle mężczyzna: 3 lub 4 (url+img wymagane, name opcjonalny)
+  var menCat1Url = "";
+  var menCat1Img = "";
+  var menCat1Alt = "";
+  var menCat1Name = "";
+
+  var menCat2Url = "";
+  var menCat2Img = "";
+  var menCat2Alt = "";
+  var menCat2Name = "";
+
+  var menCat3Url = "";
+  var menCat3Img = "";
+  var menCat3Alt = "";
+  var menCat3Name = "";
+  
+
+  // Uzupełnij tylko jeśli chcesz układ 2x2
+  var menCat4Url = "";
+  var menCat4Img = "";
+  var menCat4Alt = "";
+  var menCat4Name = "";
+
+  // CTA mężczyzna (opcjonalne)
+  var menCtaLabel = "";
+  var menCtaUrl   = "";
+
+
+  // =========================
+  // SEKCJA KOBIETA (optional)
+  // =========================
+  
+  // Tytuł + copy (opcjonalne)
+  var womenSectionTitle = "";
+  var womenSectionCopy  = "";
+  
+  // Baner kobieta (opcjonalny)
+  var womenBannerUrl = "";
+  var womenBannerImg = "";
+  var womenBannerAlt = "";
+
+  // Kafle kobieta: 3 lub 4 (url+img wymagane, name opcjonalny)
+  var womenCat1Url = "";
+  var womenCat1Img = "";
+  var womenCat1Alt = "";
+  var womenCat1Name = "";
+
+  var womenCat2Url = "";
+  var womenCat2Img = "";
+  var womenCat2Alt = "";
+  var womenCat2Name = "";
+
+  var womenCat3Url = "";
+  var womenCat3Img = "";
+  var womenCat3Alt = "";
+  var womenCat3Name = "";
+
+  // Uzupełnij tylko jeśli chcesz układ 2x2
+  var womenCat4Url = "";
+  var womenCat4Img = "";
+  var womenCat4Alt = "";
+  var womenCat4Name = "";
+
+  // CTA kobieta (opcjonalne)
+  var womenCtaLabel = "";
+  var womenCtaUrl   = "";
+
+  // Helpers
+  Func<string,bool> has = s => !string.IsNullOrWhiteSpace(s);
+  var hasHero = has(ctaMainUrl) && has(heroImgSrc);
+  var hasMainCta = has(ctaMainLabel) && has(ctaMainUrl);
+  var hasWomenCta = has(ctaWomenLabel) && has(ctaWomenUrl);
+  var hasMenCta   = has(ctaMenLabel) && has(ctaMenUrl);
+  var hasPromoCode = has(promoCodeValue);
+
+  var c1 = has(cat1Url) && has(cat1Img);
+  var c2 = has(cat2Url) && has(cat2Img);
+  var c3 = has(cat3Url) && has(cat3Img);
+  var c4 = has(cat4Url) && has(cat4Img);
+  var c5 = has(cat5Url) && has(cat5Img);
+  var c6 = has(cat6Url) && has(cat6Img);
+  var c7 = has(cat7Url) && has(cat7Img);
+  var c8 = has(cat8Url) && has(cat8Img);
+
+    // ===== Helpers: sekcja MĘŻCZYZNA =====
+  var hasMenSectionIntro   = has(menSectionTitle) || has(menSectionCopy);
+  var hasMenBanner = has(menBannerUrl) && has(menBannerImg);
+  var hasMenCtaSection = has(menCtaLabel) && has(menCtaUrl);
+
+  var m1 = has(menCat1Url) && has(menCat1Img);
+  var m2 = has(menCat2Url) && has(menCat2Img);
+  var m3 = has(menCat3Url) && has(menCat3Img);
+  var m4 = has(menCat4Url) && has(menCat4Img);
+
+  var hasMenTiles3 = m1 && m2 && m3;
+  var hasMenTiles4 = m1 && m2 && m3 && m4;
+
+  // ===== Helpers: sekcja KOBIETA =====
+  var hasWomenSectionIntro = has(womenSectionTitle) || has(womenSectionCopy);
+  var hasWomenBanner = has(womenBannerUrl) && has(womenBannerImg);
+  var hasWomenCtaSection = has(womenCtaLabel) && has(womenCtaUrl);
+
+  var w1 = has(womenCat1Url) && has(womenCat1Img);
+  var w2 = has(womenCat2Url) && has(womenCat2Img);
+  var w3 = has(womenCat3Url) && has(womenCat3Img);
+  var w4 = has(womenCat4Url) && has(womenCat4Img);
+
+  var hasWomenTiles3 = w1 && w2 && w3;
+  var hasWomenTiles4 = w1 && w2 && w3 && w4;
+}
+
+  
+<!-- “Zapychacz” -->
+  <div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
+    &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;
+  </div>
+
+  <center style="width:100%; background:#ffffff;">
+    <table role="presentation" width="100%" style="background:#ffffff;">
+      <tr>
+        <td align="center">
+
+<!-- ===== WRAPPER 600 ===== -->
+          <table role="presentation" class="wrap" width="600" style="background:#ffffff;">
+
+<!-- ===== HEADER: LOGO ===== -->
+            <tr>
+              <td align="center" style="padding:0;">
+                <a href="https://warsawsneakerstore.com/" target="_blank" rel="noopener">
+                  <img src="https://blob.sxv.pl/shops/2026/02/7eac5d819a667225a2c1ebdc099e4156f0a57dba.jpg" width="600" alt="Warsaw Sneaker Store" style="width:100%; max-width:600px;">
+                </a>
+              </td>
+            </tr>
+
+<!-- ===== HEADER: MENU ===== -->
+            <tr>
+              <td align="center" class="p10">
+                <div class="menu txt">
+                  <a href="https://warsawsneakerstore.com/menu/nowosci" target="_blank" rel="noopener">&bull;&nbsp; nowości</a>
+                  <a href="https://warsawsneakerstore.com/calendar" target="_blank" rel="noopener">&bull;&nbsp; nadchodzące</a>
+                  <a href="https://warsawsneakerstore.com/products/bestseller" target="_blank" rel="noopener">&bull;&nbsp; bestsellery</a>
+                </div>
+              </td>
+            </tr>
+
+<!-- ===== HERO: IMAGE ===== -->
+            @if (hasHero) {
+            <tr>
+              <td align="center" style="padding:0;">
+                <a href="@ctaMainUrl" target="_blank" rel="noopener">
+                  <img src="@heroImgSrc" width="600" alt="@heroImgAlt" style="width:100%; max-width:600px;">
+                </a>
+              </td>
+            </tr>
+            }
+
+<!-- ===== HERO: TEXT ===== -->
+            <tr>
+              <td class="p10 txt" style="padding:20px 10px 10px;">
+                <p class="h1">@heroTitle</p>
+                <div style="height:10px; line-height:10px;">&nbsp;</div>
+                <p class="p">@heroCopy</p>
+              </td>
+            </tr>
+@if (hasPromoCode) {
+<tr>
+  <td align="left" style="padding:8px 10px 10px;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+      @if (has(promoCodeLabel)) {
+      <tr>
+        <td align="left" style="padding:0 0 6px; font-family:'Lato',Arial,sans-serif; font-size:14px; line-height:1.4; color:#3a3a3a; font-weight:700;">
+          @promoCodeLabel
+        </td>
+      </tr>
+      }
+
+      <tr>
+        <td align="left" style="padding:0;">
+          <table role="presentation" align="left" style="border-collapse:collapse;">
+            <tr>
+              <td align="left" style="border:1px dashed #3a3a3a; padding:10px 16px; font-family:'Lato',Arial,sans-serif; font-size:20px; line-height:1.2; font-weight:700; color:#3a3a3a; letter-spacing:1px;">
+                @promoCodeValue
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      @if (has(promoCodeCopy)) {
+      <tr>
+        <td align="left" style="padding:8px 0 0; font-family:'Lato',Arial,sans-serif; font-size:14px; line-height:1.5; color:#3a3a3a;">
+          @promoCodeCopy
+        </td>
+      </tr>
+      }
+
+      @if (has(promoCodeNote)) {
+      <tr>
+        <td align="left" style="padding:4px 0 0; font-family:'Lato',Arial,sans-serif; font-size:12px; line-height:1.4; color:#666666;">
+          @promoCodeNote
+        </td>
+      </tr>
+      }
+    </table>
+  </td>
+</tr>
+}
+<!-- ===== PROMO INFO (optional) ===== -->
+            @if (has(promoInfo)) {
+            <tr>
+              <td class="p10 txt" style="padding:0 10px 6px;">
+                <p style="margin:0;font-family:'Lato',Arial,sans-serif;font-size:14px;line-height:1.5;font-weight:400;color:#3a3a3a;text-align:left;">
+                  @promoInfo
+                </p>
+              </td>
+            </tr>
+            }
+
+<!-- ===== CTA GŁÓWNE ===== -->
+    @if (hasMainCta) {
+<tr>
+  <td align="center" style="padding:10px 10px 6px;">
+
+    <!--[if mso]>
+    <table role="presentation" width="540" align="center" style="border-collapse:collapse;">
+      <tr>
+        <td align="center">
+          <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word"
+            href="@ctaMainUrl"
+            style="height:56px; v-text-anchor:middle; width:540px;"
+            arcsize="80%" stroke="f" fillcolor="#000000">
+            <w:anchorlock/>
+            <center style="color:#ffffff;font-family:'Lato',Arial,sans-serif;font-size:18px;font-weight:700;">
+              @ctaMainLabel
+            </center>
+          </v:roundrect>
+        </td>
+      </tr>
+    </table>
+    <![endif]-->
+
+    <table role="presentation" width="100%" style="border-collapse:collapse; mso-hide:all;">
+      <tr>
+        <td align="center">
+          <a href="@ctaMainUrl" target="_blank" rel="noopener"
+             style="display:block;width:100%;max-width:540px;margin:0 auto;box-sizing:border-box;text-align:center;background:#000000;color:#ffffff !important;font-family:'Lato',Arial,sans-serif;font-size:18px;font-weight:700;padding:15px 20px;border-radius:50px;text-decoration:none;">
+            @ctaMainLabel
+          </a>
+        </td>
+      </tr>
+    </table>
+
+  </td>
+</tr>
+}
+
+<!-- ===== CTA DLA NIEJ / DLA NIEGO (pod głównym) ===== -->
+            @if (hasWomenCta || hasMenCta) {
+            <tr>
+              <td align="center" style="padding:4px 10px 12px;">
+                <table role="presentation" width="100%" class="cta-subtable" style="border-collapse:collapse;">
+                  <tr>
+                    @if (hasWomenCta && hasMenCta) {
+                      <td class="cta-subcol" align="center" valign="top" style="padding:5px; width:50%;">
+                        <a href="@ctaWomenUrl" target="_blank" rel="noopener" class="cta-sub">@ctaWomenLabel</a>
+                      </td>
+                      <td class="cta-subcol" align="center" valign="top" style="padding:5px; width:50%;">
+                        <a href="@ctaMenUrl" target="_blank" rel="noopener" class="cta-sub">@ctaMenLabel</a>
+                      </td>
+                    } else if (hasWomenCta) {
+                      <td align="center" valign="top" style="padding:5px;">
+                        <a href="@ctaWomenUrl" target="_blank" rel="noopener" class="cta-sub" style="max-width:540px;width:100%;">@ctaWomenLabel</a>
+                      </td>
+                    } else if (hasMenCta) {
+                      <td align="center" valign="top" style="padding:5px;">
+                        <a href="@ctaMenUrl" target="_blank" rel="noopener" class="cta-sub" style="max-width:540px;width:100%;">@ctaMenLabel</a>
+                      </td>
+                    }
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            }
+<tr>
+  <td height="20" style="height:20px; line-height:20px; font-size:0;">&nbsp;</td>
+</tr>
+
+<!-- ===== MODULE: KAFLE KATEGORII (8/6/4/3 only) ===== -->
+            @if (c1 && c2 && c3) {
+
+              if (has(catSectionTitle)) {
+              <tr>
+                <td class="p10 txt" style="padding:15px 10px 6px;">
+                  <p style="margin:0;font-family:'Lato',Arial,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#3a3a3a;text-align:left;">
+                    @catSectionTitle
+                  </p>
+                </td>
+              </tr>
+              }
+
+              if (has(catSectionCopy)) {
+              <tr>
+                <td class="p10 txt" style="padding:0 10px 10px;">
+                  <p style="margin:0;font-family:'Lato',Arial,sans-serif;font-size:16px;line-height:1.5;font-weight:400;color:#3a3a3a;text-align:left;">
+                    @catSectionCopy
+                  </p>
+                </td>
+              </tr>
+              }
+
+              // 8 = 4+4
+              if (c4 && c5 && c6 && c7 && c8) {
+              <tr>
+                <td align="center" style="padding:0;">
+                  <table role="presentation" width="100%" style="border-collapse:collapse;">
+<tr>
+<td valign="top" style="width:25%; padding:5px 5px 0;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat1Url" target="_blank" rel="noopener"><img src="@cat1Img" alt="@cat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat1Name)) { @cat1Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat1ProductName)) { @cat1ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:25%; padding:5px 5px 0;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat2Url" target="_blank" rel="noopener"><img src="@cat2Img" alt="@cat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat2Name)) { @cat2Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat2ProductName)) { @cat2ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:25%; padding:5px 5px 0;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat3Url" target="_blank" rel="noopener"><img src="@cat3Img" alt="@cat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat3Name)) { @cat3Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat3ProductName)) { @cat3ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:25%; padding:5px 5px 0;">
+  <table role="presentation" width="100%">
+    <tr>
+      <td><a href="@cat4Url" target="_blank" rel="noopener"><img src="@cat4Img" alt="@cat4Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat4Name)) { @cat4Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat4ProductName)) { @cat4ProductName }</td></tr>
+  </table>
+</td>
+</tr>
+                
+<tr>
+<td valign="top" style="width:25%; padding:0 5px 5px;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat5Url" target="_blank" rel="noopener"><img src="@cat5Img" alt="@cat5Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat5Name)) { @cat5Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat5ProductName)) { @cat5ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:25%; padding:0 5px 5px;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat6Url" target="_blank" rel="noopener"><img src="@cat6Img" alt="@cat6Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat6Name)) { @cat6Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat6ProductName)) { @cat6ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:25%; padding:0 5px 5px;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat7Url" target="_blank" rel="noopener"><img src="@cat7Img" alt="@cat7Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat7Name)) { @cat7Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat7ProductName)) { @cat7ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:25%; padding:0 5px 5px;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat8Url" target="_blank" rel="noopener"><img src="@cat8Img" alt="@cat8Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat8Name)) { @cat8Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat8ProductName)) { @cat8ProductName }</td></tr></table>
+</td>
+</tr>
+                  </table>
+                </td>
+              </tr>
+              }
+
+              // 6 = 3+3
+              else if (c4 && c5 && c6 && !c7 && !c8) {
+              <tr>
+                <td align="center" style="padding:0;">
+                  <table role="presentation" width="100%" style="border-collapse:collapse;">
+<tr>
+<td valign="top" style="width:33.333%; padding:5px 5px 0;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+    <tr><td><a href="@cat1Url" target="_blank" rel="noopener"><img src="@cat1Img" alt="@cat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat1Name)) { @cat1Name }</td></tr>
+    <tr><td class="cat-label2">@if (has(cat1ProductName)) { @cat1ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:33.333%; padding:5px 5px 0;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+    <tr><td><a href="@cat2Url" target="_blank" rel="noopener"><img src="@cat2Img" alt="@cat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat2Name)) { @cat2Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat2ProductName)) { @cat2ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:33.333%; padding:5px 5px 0;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+    <tr><td><a href="@cat3Url" target="_blank" rel="noopener"><img src="@cat3Img" alt="@cat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat3Name)) { @cat3Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat3ProductName)) { @cat3ProductName }</td></tr></table>
+</td>
+</tr>
+      
+<tr>                
+<td valign="top" style="width:33.333%; padding:0 5px 5px;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+    <tr><td><a href="@cat4Url" target="_blank" rel="noopener"><img src="@cat4Img" alt="@cat4Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat4Name)) { @cat4Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat4ProductName)) { @cat4ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:33.333%; padding:0 5px 5px;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+    <tr><td><a href="@cat5Url" target="_blank" rel="noopener"><img src="@cat5Img" alt="@cat5Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat5Name)) { @cat5Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat5ProductName)) { @cat5ProductName }</td></tr></table>
+</td>
+<td valign="top" style="width:33.333%; padding:0 5px 5px;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+    <tr><td><a href="@cat6Url" target="_blank" rel="noopener"><img src="@cat6Img" alt="@cat6Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat6Name)) { @cat6Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat6ProductName)) { @cat6ProductName }</td></tr>
+  </table>
+</td>
+</tr>
+                  </table>
+                </td>
+              </tr>
+              }
+
+              // 4 = 2+2
+              else if (c4 && !c5 && !c6 && !c7 && !c8) {
+              <tr>
+                <td align="center" style="padding:0;">
+                  <table role="presentation" width="100%" style="border-collapse:collapse;">
+<tr>
+<td valign="top" style="width:50%; padding:5px 5px 0;">
+ <table role="presentation" width="100%">
+    <tr><td><a href="@cat1Url" target="_blank" rel="noopener"><img src="@cat1Img" alt="@cat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat1Name)) { @cat1Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat1ProductName)) { @cat1ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:50%; padding:5px 5px 0;">
+ <table role="presentation" width="100%">
+    <tr><td><a href="@cat2Url" target="_blank" rel="noopener"><img src="@cat2Img" alt="@cat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat2Name)) { @cat2Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat2ProductName)) { @cat2ProductName }</td></tr>
+ </table>
+</td>
+</tr>
+<tr>
+<td valign="top" style="width:50%; padding:0 5px 5px;">
+ <table role="presentation" width="100%">
+    <tr><td><a href="@cat3Url" target="_blank" rel="noopener"><img src="@cat3Img" alt="@cat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat3Name)) { @cat3Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat3ProductName)) { @cat3ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:50%; padding:0 5px 5px;">
+ <table role="presentation" width="100%">
+    <tr><td><a href="@cat4Url" target="_blank" rel="noopener"><img src="@cat4Img" alt="@cat4Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat4Name)) { @cat4Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat4ProductName)) { @cat4ProductName }</td></tr>
+  </table>
+  </td>
+</tr>
+                  </table>
+                </td>
+              </tr>
+              }
+
+              // 3 = 1x3 (tylko gdy nie ma 4..8)
+              else if (!c4 && !c5 && !c6 && !c7 && !c8) {
+              <tr>
+                <td align="center" style="padding:0;">
+                  <table role="presentation" width="100%" style="border-collapse:collapse;">
+<tr>
+<td valign="top" style="width:33.333%; padding:5px;">
+<table role="presentation" width="100%">
+    <tr><td><a href="@cat1Url" target="_blank" rel="noopener"><img src="@cat1Img" alt="@cat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat1Name)) { @cat1Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat1ProductName)) { @cat1ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:33.333%; padding:5px;">
+ <table role="presentation" width="100%">
+    <tr><td><a href="@cat2Url" target="_blank" rel="noopener"><img src="@cat2Img" alt="@cat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat2Name)) { @cat2Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat2ProductName)) { @cat2ProductName }</td></tr>
+  </table>
+</td>
+<td valign="top" style="width:33.333%; padding:5px;">
+  <table role="presentation" width="100%">
+    <tr><td><a href="@cat3Url" target="_blank" rel="noopener"><img src="@cat3Img" alt="@cat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+    <tr><td class="cat-label">@if (has(cat3Name)) { @cat3Name }</td></tr>
+    <tr><td class="cat-label2" valign="top">@if (has(cat3ProductName)) { @cat3ProductName }</td></tr>
+  </table>
+</td>
+</tr>
+                  </table>
+                </td>
+              </tr>
+              }
+
+              // CTA pod kaflami (opcjonalnie) — pokazuj tylko jeśli jakikolwiek układ się wyrenderował:
+              if (has(catSectionCtaLabel) && has(catSectionCtaUrl) && ( (c4 && c5 && c6 && c7 && c8) || (c4 && c5 && c6 && !c7 && !c8) || (c4 && !c5 && !c6 && !c7 && !c8) || (!c4 && !c5 && !c6 && !c7 && !c8) )) {
+              <tr>
+                <td align="center" style="padding:10px 10px 20px;">
+                  <a href="@catSectionCtaUrl" target="_blank" rel="noopener" class="cat-btn">
+                    @catSectionCtaLabel
+                  </a>
+                </td>
+              </tr>
+              }
+            }
+            
+        <tr>
+  <td height="20" style="height:20px; line-height:20px; font-size:0;">&nbsp;</td>
+</tr>
+
+<!-- ===== OPCJONALNA SEKCJA: MĘŻCZYZNA (ECDP / RAZOR) ===== -->
+@if (has(menSectionTitle)) {
+<tr>
+  <td class="p10 txt" style="padding:15px 10px 6px;">
+    <p style="margin:0;font-family:'Lato',Arial,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#3a3a3a;text-align:left;">
+      @menSectionTitle
+    </p>
+  </td>
+</tr>
+}
+@if (has(menSectionCopy)) {
+<tr>
+  <td class="p10 txt" style="padding:0 10px 10px;">
+    <p style="margin:0;font-family:'Lato',Arial,sans-serif;font-size:16px;line-height:1.5;font-weight:400;color:#3a3a3a;text-align:left;">
+      @menSectionCopy
+    </p>
+  </td>
+</tr>
+}
+
+@if (!string.IsNullOrEmpty(menBannerUrl) && !string.IsNullOrEmpty(menBannerImg))
+{
+<tr>
+  <td align="center" style="padding:20px 5px 0;">
+    <a href="@menBannerUrl" target="_blank" rel="noopener">
+      <img src="@menBannerImg" alt="@menBannerAlt" style="display:block;width:100%;height:auto;border:0;">
+    </a>
+  </td>
+</tr>
+}
+
+@if (
+  !string.IsNullOrEmpty(menCat1Url) && !string.IsNullOrEmpty(menCat1Img) &&
+  !string.IsNullOrEmpty(menCat2Url) && !string.IsNullOrEmpty(menCat2Img) &&
+  !string.IsNullOrEmpty(menCat3Url) && !string.IsNullOrEmpty(menCat3Img)
+) {
+<tr>
+  <td align="center" style="padding:0;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+
+      @if (!string.IsNullOrEmpty(menCat4Url) && !string.IsNullOrEmpty(menCat4Img)) {
+      <!-- 4 kafle = 2x2 -->
+      <tr>
+        <td valign="top" style="width:50%; padding:5px 5px 0;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@menCat1Url" target="_blank" rel="noopener"><img src="@menCat1Img" alt="@menCat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(menCat1Name)) { @menCat1Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:50%; padding:5px 5px 0;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@menCat2Url" target="_blank" rel="noopener"><img src="@menCat2Img" alt="@menCat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(menCat2Name)) { @menCat2Name }</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td valign="top" style="width:50%; padding:0 5px 5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@menCat3Url" target="_blank" rel="noopener"><img src="@menCat3Img" alt="@menCat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(menCat3Name)) { @menCat3Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:50%; padding:0 5px 5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@menCat4Url" target="_blank" rel="noopener"><img src="@menCat4Img" alt="@menCat4Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(menCat4Name)) { @menCat4Name }</td></tr>
+          </table>
+        </td>
+      </tr>
+      } else {
+      <!-- 3 kafle = 1x3 -->
+      <tr>
+        <td valign="top" style="width:33.333%; padding:5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@menCat1Url" target="_blank" rel="noopener"><img src="@menCat1Img" alt="@menCat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(menCat1Name)) { @menCat1Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:33.333%; padding:5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@menCat2Url" target="_blank" rel="noopener"><img src="@menCat2Img" alt="@menCat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(menCat2Name)) { @menCat2Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:33.333%; padding:5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@menCat3Url" target="_blank" rel="noopener"><img src="@menCat3Img" alt="@menCat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(menCat3Name)) { @menCat3Name }</td></tr>
+          </table>
+        </td>
+      </tr>
+      }
+
+    </table>
+  </td>
+</tr>
+}
+
+@if (!string.IsNullOrEmpty(menCtaLabel) && !string.IsNullOrEmpty(menCtaUrl)) {
+<tr>
+  <td align="center" style="padding:10px 10px 0;">
+    <a href="@menCtaUrl" target="_blank" rel="noopener" class="cat-btn">
+      @menCtaLabel
+    </a>
+  </td>
+</tr>
+}
+<!-- ===== /SEKCJA MĘŻCZYZNA ===== -->
+<tr>
+  <td height="20" style="height:20px; line-height:20px; font-size:0;">&nbsp;</td>
+</tr>
+
+<!-- ===== OPCJONALNA SEKCJA: KOBIETA (ECDP / RAZOR) ===== -->
+@if (has(womenSectionTitle)) {
+<tr>
+  <td class="p10 txt" style="padding:15px 10px 6px;">
+    <p style="margin:0;font-family:'Lato',Arial,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#3a3a3a;text-align:left;">
+      @womenSectionTitle
+    </p>
+  </td>
+</tr>
+}
+
+@if (has(womenSectionCopy)) {
+<tr>
+  <td class="p10 txt" style="padding:0 10px 10px;">
+    <p style="margin:0;font-family:'Lato',Arial,sans-serif;font-size:16px;line-height:1.5;font-weight:400;color:#3a3a3a;text-align:left;">
+      @womenSectionCopy
+    </p>
+  </td>
+</tr>
+}
+@if (!string.IsNullOrEmpty(womenBannerUrl) && !string.IsNullOrEmpty(womenBannerImg)) {
+<tr>
+  <td align="center" style="padding:20px 5px 0;">
+    <a href="@womenBannerUrl" target="_blank" rel="noopener">
+      <img src="@womenBannerImg" alt="@womenBannerAlt" style="display:block;width:100%;height:auto;border:0;">
+    </a>
+  </td>
+</tr>
+}
+
+@if (
+  !string.IsNullOrEmpty(womenCat1Url) && !string.IsNullOrEmpty(womenCat1Img) &&
+  !string.IsNullOrEmpty(womenCat2Url) && !string.IsNullOrEmpty(womenCat2Img) &&
+  !string.IsNullOrEmpty(womenCat3Url) && !string.IsNullOrEmpty(womenCat3Img)
+) {
+<tr>
+  <td align="center" style="padding: 0;">
+    <table role="presentation" width="100%" style="border-collapse:collapse;">
+
+      @if (!string.IsNullOrEmpty(womenCat4Url) && !string.IsNullOrEmpty(womenCat4Img)) {
+      <!-- 4 kafle = 2x2 -->
+      <tr>
+        <td valign="top" style="width:50%; padding:5px 5px 0;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@womenCat1Url" target="_blank" rel="noopener"><img src="@womenCat1Img" alt="@womenCat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(womenCat1Name)) { @womenCat1Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:50%; padding:5px 5px 0;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@womenCat2Url" target="_blank" rel="noopener"><img src="@womenCat2Img" alt="@womenCat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(womenCat2Name)) { @womenCat2Name }</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td valign="top" style="width:50%; padding:0 5px 5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@womenCat3Url" target="_blank" rel="noopener"><img src="@womenCat3Img" alt="@womenCat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(womenCat3Name)) { @womenCat3Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:50%; padding:0 5px 5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@womenCat4Url" target="_blank" rel="noopener"><img src="@womenCat4Img" alt="@womenCat4Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(womenCat4Name)) { @womenCat4Name }</td></tr>
+          </table>
+        </td>
+      </tr>
+      } else {
+      <!-- 3 kafle = 1x3 -->
+      <tr>
+        <td valign="top" style="width:33.333%; padding:5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@womenCat1Url" target="_blank" rel="noopener"><img src="@womenCat1Img" alt="@womenCat1Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(womenCat1Name)) { @womenCat1Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:33.333%; padding:5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@womenCat2Url" target="_blank" rel="noopener"><img src="@womenCat2Img" alt="@womenCat2Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(womenCat2Name)) { @womenCat2Name }</td></tr>
+          </table>
+        </td>
+        <td valign="top" style="width:33.333%; padding:5px;">
+          <table role="presentation" width="100%">
+            <tr><td><a href="@womenCat3Url" target="_blank" rel="noopener"><img src="@womenCat3Img" alt="@womenCat3Alt" style="display:block;width:100%;height:auto;border:0;"></a></td></tr>
+            <tr><td class="cat-label">@if (!string.IsNullOrEmpty(womenCat3Name)) { @womenCat3Name }</td></tr>
+          </table>
+        </td>
+      </tr>
+      }
+
+    </table>
+  </td>
+</tr>
+}
+
+@if (!string.IsNullOrEmpty(womenCtaLabel) && !string.IsNullOrEmpty(womenCtaUrl)) {
+<tr>
+  <td align="center" style="padding:10px 10px 20px;">
+    <a href="@womenCtaUrl" target="_blank" rel="noopener" class="cat-btn">
+      @womenCtaLabel
+    </a>
+  </td>
+</tr>
+}
+<!-- ===== /SEKCJA KOBIETA ===== -->
+
+            <!-- ===== FOOTER STARTS FROM DIVIDER ===== -->
+            <tr>
+              <td class="p10x0">
+                <table role="presentation" width="100%">
+                  <tr>
+                    <td style="border-top:1px solid #efefef; font-size:0; line-height:0;">&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- ===== FOOTER: LOGO SMALL ===== -->
+            <tr>
+              <td align="center" class="p10">
+                <img src="https://blob.sxv.pl/shops/2026/02/7eac5d819a667225a2c1ebdc099e4156f0a57dba.jpg" width="244" alt="WSS" style="width:42%; max-width:244px;">
+              </td>
+            </tr>
+
+            <!-- ===== FOOTER: SOCIAL MENU ===== -->
+            <tr>
+              <td align="center" style="padding:10px 0;">
+                <div class="social txt">
+                  <a href="https://www.facebook.com/people/Warsaw-Sneaker-Store/100078539120499/" target="_blank" rel="noopener">FACEBOOK</a>
+                  <a href="https://www.instagram.com/warsawsneakerstore" target="_blank" rel="noopener">INSTAGRAM</a>
+                  <a href="https://www.tiktok.com/@ws2_store" target="_blank" rel="noopener">TIKTOK</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- ===== FOOTER: LEGAL + PREF/UNSUB ===== -->
+            <tr>
+              <td class="p10 txt">
+                <div class="legal">
+                  <p>Ta wiadomość została wysłana na adres <strong>@(Model.CustomerEmail)</strong> przez sklep internetowy warsawsneakerstore.com należący do Szopex sp. z o.o. z siedzibą w Olsztynie, ul. Kotańskiego 6, 10-166 Olsztyn wpisana do rejestru przedsiębiorców KRS pod numerem 0001123661. NIP 739 020 22 40, REGON 510525357.</p>
+                  
+                  <p>Administratorem Twoich danych osobowych jest Szopex sp. z o.o. z siedzibą w Olsztynie ul. Kotańskiego 6, 10-166 Olsztyn.
+                    Więcej informacji na temat przetwarzania danych:
+                    <a href="https://warsawsneakerstore.com/content/polityka-prywatnosci-i-polityka-cookie,218.html" target="_blank" rel="noopener">Polityka prywatności</a>
+                  </p>
+                  
+                  <p><a href="@(Model.InsertUnsubscribeLink())" target="_blank" rel="noopener">Kliknij tutaj, aby w przyszłości nie otrzymywać podobnych wiadomości.</a></p>
+                </div>
+              </td>
+            </tr>
+
+          </table>
+          <!-- ===== /WRAPPER ===== -->
+
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>
